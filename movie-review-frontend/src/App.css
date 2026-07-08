@@ -1,0 +1,187 @@
+.App {
+  text-align: center;
+}
+
+/* ==================== PREMIUM NAVBAR LAYOUT ==================== */
+/* This handles your navbar style right inside the global App styles */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 40px;
+  
+  /* Matches the glass-morphing blend of your movie containers */
+  background-color: rgba(20, 20, 22, 0.75); 
+  backdrop-filter: blur(20px); 
+  -webkit-backdrop-filter: blur(20px);
+  
+  /* Bottom accent line separating navbar from page contents */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Navbar Branding Logo */
+.navbar-logo a {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #e50914; /* Streaming Red Accent */
+  text-decoration: none;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+  transition: opacity 0.2s ease;
+}
+
+.navbar-logo a:hover {
+  opacity: 0.9;
+}
+
+/* Navigation Link Containers */
+.navbar-links {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Individual Navigation Tab Links */
+.navbar-links a {
+  color: #a1a1a6; /* Premium silver-gray text matching your metadata labels */
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.navbar-links a:hover,
+.navbar-links a.active {
+  color: #ffffff; /* Turns bright white on hover or active page selection */
+}
+
+/* Optional Authentication/Action buttons inside the header bar */
+.navbar-btn {
+  background-color: #e50914;
+  color: #ffffff !important;
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.navbar-btn:hover {
+  background-color: #b80710;
+  transform: translateY(-1px);
+}
+
+/* ==================== PREMIUM PROFILE PAGE ==================== */
+.profile-page {
+  min-height: 100vh;
+  background-image: url('http://googleusercontent.com/image_collection/image_retrieval/6390448818481654305_0');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: #0c0c0e; 
+  background-blend-mode: multiply;
+  padding: 60px 20px;
+  color: #f5f5f7;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  box-sizing: border-box;
+}
+
+.profile-container {
+  max-width: 600px;
+  margin: 40px auto 0 auto;
+  background-color: rgba(20, 20, 22, 0.85); 
+  backdrop-filter: blur(16px); 
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+  text-align: left;
+}
+
+.profile-container h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 24px;
+  border-left: 4px solid #e50914; 
+  padding-left: 12px;
+  color: #ffffff;
+}
+
+.profile-info {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.profile-info p {
+  font-size: 1.05rem;
+  margin: 12px 0;
+  color: #a1a1a6;
+}
+
+.profile-info strong {
+  color: #ffffff;
+}
+
+.role-badge {
+  background-color: #e50914;
+  color: #fff;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  margin-left: 8px;
+  display: inline-block;
+}
+
+/* ==================== LEGACY REACT APP STYLES (FALLBACK) ==================== */
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #0c0c0e; /* Darkened from slate gray to match streaming theme */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #e50914; /* Updated link accent to streaming red */
+  text-decoration: none;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

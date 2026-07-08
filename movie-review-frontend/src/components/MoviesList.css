@@ -1,0 +1,127 @@
+/* ==================== PREMIUM OVERHAUL ==================== */
+.movies-page {
+  min-height: 100vh;
+  background-image: url('../../public/background.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: #0c0c0e; 
+  background-blend-mode: multiply;
+  padding: 40px 20px;
+  color: #f5f5f7;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.movies-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: rgba(20, 20, 22, 0.85); 
+  backdrop-filter: blur(16px); 
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+.movies-container h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 20px;
+  border-left: 4px solid #e50914; 
+  padding-left: 12px;
+}
+
+/* ==================== MOVIE CARDS GRID ==================== */
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+  align-items: stretch; /* Forces all cards in a row to match height perfectly */
+}
+
+.movie-card {
+  background-color: #1c1c1e; 
+  border: 1px solid #2c2c2e;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+  
+  /* Flexbox parameters to achieve baseline locking */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.movie-card-body {
+  flex-grow: 1; /* Absorbs any trailing empty space to force the footer downwards */
+  display: flex;
+  flex-direction: column;
+}
+
+.movie-description {
+  margin-bottom: 20px;
+}
+
+.movie-card-footer {
+  margin-top: auto; /* Rigid layout lock to the base of the card component */
+  border-top: 1px solid rgba(255, 255, 255, 0.1); /* Clean premium divider */
+  padding-top: 16px;
+}
+
+/* Premium hover effect */
+.movie-card:hover {
+  transform: translateY(-5px);
+  border-color: #e50914;
+  box-shadow: 0 12px 20px rgba(229, 9, 20, 0.15);
+}
+
+/* Typography elements within cards */
+.movie-card h3 a {
+  transition: color 0.2s ease;
+}
+
+.movie-card h3 a:hover {
+  color: #e50914 !important;
+}
+
+.movie-card p {
+  color: #a1a1a6;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin: 8px 0;
+}
+
+.movie-card p strong {
+  color: #ffffff;
+}
+
+/* ==================== HORIZONTAL SCROLL FOR RECOMMENDATIONS ==================== */
+.recommendations-wrapper {
+  margin-bottom: 3rem;
+  background: #141416 !important;
+  border: 1px solid #2a2a2c !important;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+.rec-scroll-row {
+  scrollbar-width: thin;
+  scrollbar-color: #e50914 #111;
+}
+
+.rec-scroll-row::-webkit-scrollbar {
+  height: 6px;
+}
+
+.rec-scroll-row::-webkit-scrollbar-track {
+  background: #111;
+  border-radius: 4px;
+}
+
+.rec-scroll-row::-webkit-scrollbar-thumb {
+  background: #e50914;
+  border-radius: 4px;
+}
